@@ -86,6 +86,13 @@ export const CURATED_SETS = [
 
 export const SKILLS_AND_TOOLS = [
   {
+    name: 'cartoon-audio-short (SKILL.md)',
+    category: 'Agent Skill',
+    description:
+      'Make a vertical animated cartoon short (1080x1920, 30fps). Offers 10 ideas, writes the script, then turns your voiceover into a finished MP4 with 2D bean-head cartoon cards in a 3D ink-outlined world, plus synthesized music & SFX at 50% voice level.',
+    url: 'https://github.com/mromidev/claude-animated-shorts',
+  },
+  {
     id: 'yt-dlp',
     title: 'yt-dlp',
     author: 'The Downloader',
